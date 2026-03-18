@@ -1,0 +1,11 @@
+packages:
+  "framer-motion": "For smooth, elegant scroll animations and page transitions required for a premium feel"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind CSS classes"
+
+images: []
+
+notes:
+  - "This is a purely static single-page application frontend. No backend API integration is required."
+  - "Smooth scrolling is implemented natively using CSS and JavaScript scrollIntoView."
+  - "WhatsApp integration uses direct links to the provided phone number."

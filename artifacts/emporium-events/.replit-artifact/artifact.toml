@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Emporium Events"
+version = "1.0.0"
+id = "artifacts/emporium-events"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 22631
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/emporium-events run dev"
+
+[services.env]
+PORT = "22631"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/emporium-events", "run", "build"]
+publicDir = "artifacts/emporium-events/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
